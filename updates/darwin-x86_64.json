@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "# 帧对 v0.2.0\n\n- 校对页支持同步播放切片和原片，播放时可拖动进度查看对应画面。两侧预览尺寸保持一致，载入和切换画面时更稳定。\n- 调整片段时，画面相似度在后台继续计算，减少拖动和编辑时的等待。校对页收起概览，为预览和编辑留出更多空间。\n- 精确模式默认每 0.55 秒取样，快速模式默认每 0.75 秒取样。手动取样间隔可缩短至 0.25 秒，便于处理短镜头和柔和转场。\n- 改进短镜头、变速和切点附近的匹配，减少把剪切误判为变速的情况。重跑匹配时可复用已经完成的部分分析。\n- 改善剪映、CapCut 等剪辑软件的导出结果，修复定格画面起点与校对预览不一致、时间线个别位置漏帧的问题。\n- 素材库支持点击文件夹名称，直接在系统文件管理器中打开对应目录。",
-  "pub_date": "2026-11-21T01:43:30+08:00",
+  "version": "0.2.1",
+  "notes": "# 帧对 v0.2.1\n\n- 改进普通原速镜头和短字幕卡的匹配复核，减少重复核对，复核进度会显示当前步骤。\n- 匹配设置会提示关闭「检查画面一致性」的影响。关闭后可更快得到粗匹配结果，未核实的镜头会标为待复核，方便手动精修。\n- 匹配前会检查可用内存，内存不足时提前提示。修复个别裁切范围异常导致精修任务中止的问题。\n- 导出的剪映和 CapCut 草稿默认关闭等比缩放锁定，可以分别调整片段的横向和纵向缩放。\n- 应用内下载更新时，网络短暂中断后会自动重试，在服务器支持的情况下接着下载。安装前仍会验证更新包签名。",
+  "pub_date": "2026-11-30T08:39:26+08:00",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkZ0b1JzL2dyb0xJMFB5cFBVcGlCZFMvKzBPYUZsdG5NZWhQRmFpMllFNUpBSkVTZUVPZk0zeEpidElUOUthYXV5WGtrRTR6anlMRWs2R0JFcy9kQy9lREpmOVNKVFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTk4MDc3CWZpbGU65bin5a+5LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMApHaHRPeE53UytIazdEcDZ3S1Mwbm0rR0xnTlhRQURWcWQwTVRleTJIMDRPb0gzam9TaFdRc2pCa2RtRmZXbzJ1cUxqZEtPM0s3QVhaQ2VVNy8rU1FBZz09Cg==",
-      "url": "https://github.com/Gru110110110/Framatch-Public/releases/download/v0.2.0/Framatch_0.2.0_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkZ0b1JzL2dyb0NwSTVOOU0wNTc2S2IxYnBNem9IRWRPUExOSXNjYkhxRFRyR3VkOXBybW1zK242SFlGZUczOUg2RzcxQkszOUptdHl1NVAvQU9WY0tLMWVUcDRLeFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwNjA3CWZpbGU65bin5a+5LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQpYbkRpMFJzdE85cElHY2xVTzQySVRlNm1BaEU3djFZM1FvL0tTdm5UQTlzK1JLZDRBd09MeENrcTJJL0FqT2ZJMWJiaEdmR29wT0s2M1ZRTVoyOTdBQT09Cg==",
+      "url": "https://github.com/Gru110110110/Framatch-Public/releases/download/v0.2.1/Framatch_0.2.1_x64.app.tar.gz"
     }
   }
 }
