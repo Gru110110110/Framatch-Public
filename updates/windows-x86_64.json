@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "# 帧对 v0.2.1\n\n- 改进普通原速镜头和短字幕卡的匹配复核，减少重复核对，复核进度会显示当前步骤。\n- 匹配设置会提示关闭「检查画面一致性」的影响。关闭后可更快得到粗匹配结果，未核实的镜头会标为待复核，方便手动精修。\n- 匹配前会检查可用内存，内存不足时提前提示。修复个别裁切范围异常导致精修任务中止的问题。\n- 导出的剪映和 CapCut 草稿默认关闭等比缩放锁定，可以分别调整片段的横向和纵向缩放。\n- 应用内下载更新时，网络短暂中断后会自动重试，在服务器支持的情况下接着下载。安装前仍会验证更新包签名。",
-  "pub_date": "2026-11-30T08:39:26+08:00",
+  "version": "0.2.2",
+  "notes": "# 帧对 v0.2.2\n\n- 改进快切、静止标题卡、日期淡入淡出和裁切画面的匹配，找回更多漏匹配的镜头。画面或时间仍有歧义时，会保留候选供手动校对。\n- 精确匹配会先给出首轮结果，可按需运行可取消的补充复核，已确认的镜头会保留。可以在偏好设置中关闭核验限时。\n- 对齐校对页的原片定位、相似度检查和编辑后预览，修正导出到时间线的部分帧边界。\n- 导出时可为匹配片段前后预留画面。剪映新增「仅分割原片」模式。重名文件会自动编号，导出后可打开文件所在位置。\n- Windows 会显示实际使用的推理后端和选择原因。手动指定显卡时会验证模型能否在该设备上运行以及计算结果是否一致。满足校验条件时，NVIDIA 显卡还可加速部分原片抽帧和候选筛选。",
+  "pub_date": "2026-12-14T16:21:38+08:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkZ0b1JzL2dyb005d3ROWStKUEJHMlhMNG9RTHhxSWU1ZEdicCtYKzZQdzFqa2greVIvd2lydG9ienNBaVdyUWZiVUJ4aTdyQ3VieHltcTdWeVFQR0p3MDlVa2pXRkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAyNTQxCWZpbGU65bin5a+5XzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQpDMHUrTEFWVXV1SHhTQnNlWm90WHU1cTJFeFJWNGZXYnViY0w3UUgyYXZpTTduMnZhZHEyTEhNMHM4M1RNbmNXOWFLVlZmRThSU2lhVzRBU21SelNEZz09Cg==",
-      "url": "https://github.com/Gru110110110/Framatch-Public/releases/download/v0.2.1/Framatch_0.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkZ0b1JzL2dyb0dLbHczL3BRSzBJOHBEQUVraXM3dEI3MjBjQjlQUzlGcWF4OFBDZzBtT2hnazh0N3UyeUo2ZlZTQkFqUnZTNzErWjl4QTk4djM5Wk85VmVmck5SS3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwMjUyCWZpbGU65bin5a+5XzAuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMgpmL0JwMjFVMitLTXQ3cndBMDd2dDVQOWt3ZGhsR0VHZENWRlQ0dUtTY29LemFjS3J0dGtGVm01OFVSTUhsOFFTdlVtNVJuWlZ2Qk9PNk1HYzlUN3NCZz09Cg==",
+      "url": "https://github.com/Gru110110110/Framatch-Public/releases/download/v0.2.2/Framatch_0.2.2_x64-setup.exe"
     }
   }
 }
